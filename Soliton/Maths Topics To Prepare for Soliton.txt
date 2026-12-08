@@ -1,0 +1,75 @@
+Coordinate Geometry — Conic (Ellipse) & Line: intersection points 
+
+Coordinate Geometry — Parabola: determine parameters from points
+
+Coordinate Geometry — Circle through three points
+
+Geometry — Area of shaded region (square vs regular octagon)
+
+Plane Geometry — Circles in polygon angles / tangency; area of multiple circles 
+
+CS/Discrete Math — Formal Languages & Automata: DFA construction/minimization  
+
+Sequences & Series — Geometric progression / infinite series via nested squares  
+
+Mensuration (3D) — Volume: cube minus inscribed cylinder 
+
+Mensuration (3D) — Surface area / painting of composite cubes  
+
+Mensuration — Volume conservation: cuboid reshaped into cylinder
+
+Mensuration — Volume conservation (melting cubes into a cube)
+
+Mensuration + Algebra — Similarity/proportions in right triangle; percent change 
+
+Number Series / Pattern recognition 
+
+Calculus — Differentiation at a point 
+
+Calculus (Applied) — Derivatives: power from work function (P = dW/dt)
+
+Algebra — Factorization on cube corner products: (a+b)(c+d)(e+f) style identity   
+
+Algebra — Symmetric equation in x and y 
+
+Algebraic identities — Decode operator expression to (a±b)^2
+
+Functions — Even/Odd function condition; parameter fitting 
+
+Factorial / Flowchart tracing — Programming logic + basic factorial math  
+
+Sequences/Series — Growth pattern / recurrence 
+
+Modular arithmetic — Cyclic counting / periodicity 
+
+Trigonometry — Heights & distances 
+
+Combinatorics & Probability — Counting selections on chessboard
+
+Probability — Conditional probability with two card packs  
+
+Probability — Independent events / survival probability  
+
+Permutations & Combinations — Seating/arrangements with capacity constraints 
+
+Permutations / Inversions — Minimum adjacent swaps to reverse sequence 
+
+Fractions/Ratio — Lost pearls word problem   
+
+Percentages — Successive profit/gain
+
+Profit & Loss — Gain% if selling price changes 
+
+Ratio/Coins — Linear equations from coin ratio and total value
+
+Coin change — Counting combinations / integer solutions  
+
+Time & Work — Work-rate proportion
+
+Clocks — Gain/Loss; when clock shows correct time 
+
+Time & Work — Men/Women work equivalence + fractional work 
+
+
+Prepared by K.Kishore 
+Technical Trainer , BYTS

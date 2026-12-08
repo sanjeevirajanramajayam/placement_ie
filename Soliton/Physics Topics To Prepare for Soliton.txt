@@ -1,0 +1,63 @@
+Gravitation — escape velocity at altitude 
+
+Gravitation — gravitational field intensity & potential; relation between g and V (Gravitational Force)
+
+Kinematics — variable acceleration; integrate a(t) → v(t), x(t) (Kinectic Energy)
+
+Kinematics — relative velocity / vertical motion between two heights 
+
+Kinematics — piecewise acceleration then free fall; time in air 
+
+Work–Energy — work done by variable radial (central) force; circular motion 
+
+Work–Energy — retarding force over distance; final speed 
+
+speed, speed constraint & odometer readings
+
+Mechanical Power — DC motor torque & rpm 
+
+Mechanical Energy — KE ↔ PE (maximum height in vertical throw) 
+
+Mechanics — 1D collision on frictionless surface; momentum (± KE if elastic) 
+
+Mechanics — free fall + perfectly inelastic collision; kinetic energy loss 
+
+Aerodynamics — Magnus effect (spin + airflow) causing curved football path 
+
+Thermodynamics — refrigerator in a closed room; heat pump → net warming 
+
+Current Electricity — charge/current/time (Q = I·t) 
+
+Circuits (Current, voltage, resistance)
+
+Current Electricity — Ohm’s law; resistance; current at changed voltage 
+
+Current Electricity — circuit analysis for unknown emf (E) & current (I) using Kirchhoff’s laws (Krichhoff’s Law)
+
+Current Electricity — Wheatstone bridge / equivalent resistance between nodes 
+
+Current Electricity — infinite resistor network / infinite ladder; self‑similarity to compute equivalent resistance
+
+Electrostatics — capacitor charging; behavior when fully charged
+
+Electrostatics — point where net electric field is zero for unequal opposite charges 
+
+Momentum Conservation — collision of two cars; resultant velocity (Momentum)
+
+Rotational Motion — angular speed from angular displacement & time 
+
+Relative Motion / Speed–Time — two cars; meeting/interchange point 
+
+Relative Motion — boat & stream; speed of current/raft 
+
+Relative Motion — trains catch-up problem 
+
+Force
+
+Equations of motion 
+
+
+Prepared by K.Kishore 
+Technical Trainer , BYTS
+
+ 

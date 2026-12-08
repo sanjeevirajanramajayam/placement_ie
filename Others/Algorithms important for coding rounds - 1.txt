@@ -1,0 +1,184 @@
+Complete DSA Roadmap
+
+  |-- Basic_Data_Structures
+  |     |-- Arrays
+  |     |-- Strings
+  |     |-- Linked_Lists
+  |     |-- Stacks
+  |     └─ Queues
+  |
+  |-- Advanced_Data_Structures
+  |     |-- Trees
+  |     |     |-- Binary_Trees
+  |     |     |-- Binary_Search_Trees
+  |     |     |-- AVL_Trees
+  |     |     └─ Red Black-Trees
+  |     |
+  |     |-- Graphs
+  |     |     |-- Graph_Representation
+  |     |     |      |- Adjacency_Matrix
+  |     |     |      └ Adjacency_List
+  |     |     |
+  |     |     |-- Depth-First_Search
+  |     |     |-- Breadth-First_Search
+  |     |     |-- Shortest_Path_Algorithms
+  |     |     |      |- Dijkstra's_Algorithm
+  |     |     |      └ Bellman-Ford_Algorithm
+  |     |     |
+  |     |     └─ Minimum_Spanning_Tree
+  |     |            |- Prim's_Algorithm
+  |     |            └ Kruskal's_Algorithm
+  |     |-----sets - Hashset
+
+	 -----Table - Hashtable - HashMap
+  |     |-- Heaps
+  |     |     |-- Min_Heap
+  |     |     |-- Max_Heap
+  |     |     └─ Heap_Sort
+  |     |
+  |     |-- Hash_Tables
+  |     |-- Disjoint_Set_Union
+  |     |-- Trie
+  |     |-- Segment_Tree
+  |     └─ Fenwick_Tree
+  |
+  |-- Algorithmic_Paradigms
+  |     |-- Brute_Force
+  |     |-- Divide_and_Conquer
+  |     |-- Greedy_Algorithms
+  |     |-- Dynamic_Programming
+  |     |-- Backtracking
+  |     |-- Sliding_Window_Technique
+  |     |-- Two_Pointer_Technique
+  |     └─ Divide_and_Conquer_Optimization
+  |           |-- Merge_Sort_Tree
+  |           └─ Persistent_Segment_Tree
+  |
+  |-- Searching_Algorithms
+  |     |-- Linear_Search
+  |     |-- Binary_Search
+  |     |-- Depth-First_Search
+  |     └─ Breadth-First_Search
+  |
+  |-- Sorting_Algorithms
+  |     |-- Bubble_Sort
+  |     |-- Selection_Sort
+  |     |-- Insertion_Sort
+  |     |-- Merge_Sort
+  |     |-- Quick_Sort
+  |     └─ Heap_Sort
+  |
+  |
+  |-- Dynamic_Programming
+  |     |-- Introduction_to_DP
+  |     |-- Fibonacci_Series_using_DP
+  |     |-- Longest_Common_Subsequence
+  |     |-- Longest_Increasing_Subsequence
+  |     |-- Knapsack_Problem
+  |     |-- Matrix_Chain_Multiplication
+  |     └─ Dynamic_Programming_on_Trees
+  |
+  |-- Mathematical_and_Bit_Manipulation_Algorithms
+  |     |-- Prime_Numbers_and_Sieve_of_Eratosthenes
+  |     |-- Greatest_Common_Divisor
+  |     |-- Least_Common_Multiple
+  |     |-- Modular_Arithmetic
+  |     └─ Bit_Manipulation_Tricks
+  |
+  |-- Others
+  |     └─ String_Algorithms
+  |            |-- KMP_Algorithm
+  |            └─ Rabin-Karp_Algorithm
+  |
+  |-- OnlinePlatforms
+  |     |-- LeetCode
+  |     |-- HackerRank
+	|-- Gfg
+
+All the best 👍👍
+
+the important algorithms like mostly repeated in problem solving , coding rounds in placement drives 
+-------------------------------------------------------------------------------
+1) Arrays
+•	Frequency map (HashMap / int[ ] count): anagrams, duplicates, majority element, subarray sums
+•	Prefix sum (+ hashmap): subarray sum = K, longest subarray with sum K, range sum queries
+•	Difference array: range update problems
+•	Sorting + logic: merge intervals, meeting rooms, 2-sum variants, greedy setups
+2) Two Pointers
+•	Opposite ends: 2-sum (sorted), remove duplicates, container water
+•	Same direction: fast/slow pointer (cycle, remove nth, middle)
+•	In-place partitioning: Dutch national flag (0/1/2), move zeros
+3) Sliding Window
+•	Fixed window: max sum of size K, first negative, count distinct in window
+•	Variable window: longest substring without repeat, min window substring, subarray product < K
+4) Binary Search (not just “search”)
+•	On sorted array: first/last occurrence, lower/upper bound
+•	Binary search on answer: min days, capacity, Koko eating bananas, allocate books
+•	Rotated array: find pivot/search, minimum in rotated
+5) Recursion & Backtracking
+•	Subsets / subsequences: power set, subset sum, combinations
+•	Permutations: unique permutations
+•	N-Queens / Sudoku / rat maze
+•	Teach: choose → explore → unchoose + pruning
+6) Trees (very frequent)
+•	Traversals: preorder/inorder/postorder, level order (BFS)
+•	Height/diameter/balanced (LC 110 style bottom-up)
+•	LCA, path sum, root-to-leaf paths
+•	BST basics: insert/search/delete, validate BST, kth smallest
+7) Graphs (also frequent)
+•	BFS/DFS: connected components, shortest path in unweighted graph
+•	Topological sort: course schedule, DAG ordering (Kahn + DFS)
+•	Union-Find (DSU): cycle detection, islands, Kruskal usage
+•	Shortest paths: Dijkstra (weighted), BFS (grid/maze)
+8) Dynamic Programming (round-decider)
+Teach patterns (students struggle without patterns):
+•	1D DP: climbing stairs, house robber, min cost
+•	0/1 Knapsack: subset sum, partition equal subset, target sum
+•	LCS family: LCS, longest palindromic subsequence
+•	DP on grid: unique paths, min path sum
+•	Kadane (max subarray) = must
+9) Greedy (very common in stories)
+•	Interval scheduling, activity selection
+•	Min platforms / meeting rooms
+•	Jump game, gas station
+•	Sorting + greedy decisions
+10) Heap / Priority Queue
+•	Kth largest/smallest, top-K frequent
+•	Merge k sorted lists/arrays
+•	Streaming median / nearly sorted array
+
+
+________________________________________
+Algorithms
+--------------
+1.	Dutch National Flag
+2.	Kadane's
+3.	Moore’s Voting
+4.	Floyd cycle detection
+5.	Sliding Window patterns
+6.	Prefix sum + hashmap
+7.	Binary search + binary search on answer
+8.	Monotonic stack
+9.	BFS/DFS + Topo sort (Kahn)
+10.	Dijkstra
+11.	DSU + Kruskal
+12.	0/1 Knapsack + LCS + LIS
+
+________________________________________
+Trees
+•	DFS Traversals: preorder/inorder/postorder
+•	BFS (Level Order): queue-based
+•	LCA (Lowest Common Ancestor): very common
+•	Tree DP bottom-up trick: return height / return -1 for “unbalanced” (LC110 style)
+Graphs
+•	BFS / DFS: components, grid problems, shortest path in unweighted graph
+•	Topological Sort
+o	Kahn’s Algorithm (BFS indegree)
+o	DFS topo
+•	Dijkstra’s Algorithm: shortest path (positive weights)
+•	Bellman–Ford: negative edges, detect negative cycles (less common but good)
+•	Floyd–Warshall: all-pairs shortest path (small N)
+•	Minimum Spanning Tree
+o	Kruskal’s Algorithm (DSU)
+o	Prim’s Algorithm (PQ)
+•	Union-Find / DSU: cycle detection, connecting components, “number of islands” variations

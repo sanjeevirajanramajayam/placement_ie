@@ -1,0 +1,167 @@
+1.Group 3 Elements
+
+You are given N distinct numbers. You are tasked with finding the number of groups of 2 or 3 that can be formed whose sum is divisible by three.
+
+Solution :
+#include <studio.h> 
+
+  
+int numOfCombinations(int arr[], int N) 
+{ 
+    
+    int C[3] = { 0, 0, 0 }; 
+  
+    
+    for (int i = 0; i < N; ++i) 
+        ++C[arr[i] % 3]; 
+  
+    
+    return C[1] * C[2] + C[0] * (C[0] - 1) / 2 + C[0] * (C[0] - 1) * (C[0] - 2) / 6 + C[1] * (C[1] - 1) * (C[1] - 2) / 6 + C[2] * (C[2] - 1) * (C[2] - 2) / 6 + C[0] * C[1] * C[2]; 
+} 
+int main() 
+{ 
+    int arr1[6] = { 1, 5, 7, 2, 9, 14 }; 
+     numOfCombinations(arr1, 6) ;
+    int arr2[4] = { 3, 6, 9, 12 }; 
+    numOfCombinations(arr2, 4);
+    return 0; 
+} 
+
+2.Wild card matching 
+
+Given a text and a wildcard pattern, implement wildcard pattern matching algorithm that finds if wildcard pattern is matched with text. The matching should cover the entire text (not partial text).
+
+The wildcard pattern can include the characters ‘?’ and ‘*’
+‘?’ – matches any single character
+‘*’ – Matches any sequence of characters (including the empty sequence)
+
+Solution :
+#include <studio.h> 
+  
+
+int strmatch(char str[], char pattern[], 
+              int n, int m) 
+{ 
+    
+    if (m == 0) 
+        return (n == 0); 
+  
+     
+    int lookup[n + 1][m + 1]; 
+  
+    
+    memset(lookup, 0, sizeof(lookup)); 
+  
+    
+    lookup[0][0] = 1; 
+  
+    
+    for (int j = 1; j <= m; j++) 
+        if (pattern[j - 1] == '*') 
+            lookup[0][j] = lookup[0][j - 1]; 
+  
+    
+    for (int i = 1; i <= n; i++) 
+    { 
+        for (int j = 1; j <= m; j++) 
+        { 
+
+            if (pattern[j - 1] == '*') 
+                lookup[i][j] = lookup[i][j - 1] || 
+                               lookup[i - 1][j]; 
+  
+            
+            else if (pattern[j - 1] == '?' || 
+                    str[i - 1] == pattern[j - 1]) 
+                lookup[i][j] = lookup[i - 1][j - 1]; 
+  
+             
+            else lookup[i][j] = 0; 
+        } 
+    } 
+  
+    return lookup[n][m]; 
+} 
+
+  int main() 
+{ 
+    char str[] = "baaabab"; 
+    char pattern[] = "*****ba*****ab"; 
+    
+  
+    if (strmatch(str, pattern, strlen(str), 
+                         strlen(pattern))) 
+       printf ("Yes") ; 
+    else
+        printf("No"); 
+  
+    return 0; 
+} 
+
+3.Minimum sum of numbers in an array that exceeds sum
+
+Solution :
+
+
+int solve(int arr[], int n) 
+{ 
+    
+    sort(arr, arr + n); 
+  
+    
+    int a = 0, b = 0; 
+    for (int i = 0; i < n; i++) 
+    { 
+        
+        if (i & 1) 
+            a = a*10 + arr[i]; 
+        else
+            b = b*10 + arr[i]; 
+    } 
+  
+    
+    return a + b; 
+} 
+  
+int main() 
+{ 
+    int arr[] = {6, 8, 4, 5, 2, 3}; 
+    int n = sizeof(arr)/sizeof(arr[0]); 
+    return 0; 
+} 
+
+4.Lexographical possible words
+
+Solution :
+
+string lexicographicSubConcat(string s) 
+{ 
+    int n = s.length(); 
+  
+ 
+    int sub_count = n*(n+1)/2; 
+    string arr[sub_count];      
+  
+     
+    int index = 0; 
+    for (int i = 0; i < n; i++)  
+        for (int len = 1; len <= n - i; len++)  
+            arr[index++] = s.substr(i, len); 
+      
+     
+    sort(arr, arr + sub_count);  
+  
+     
+    string res = ""; 
+    for (int i = 0; i < sub_count; i++)  
+        res += arr[i];      
+          
+    return res;     
+} 
+  
+int main() 
+{ 
+    string s = "abc";  
+    lexicographicSubConcat(s); 
+    return 0; 
+}  
